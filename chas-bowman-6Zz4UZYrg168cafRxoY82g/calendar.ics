@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scott White Transaction Portal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:7877 Blue Jay Way Transaction Timeline
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-listed@portal.boughtwithscott.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Listed — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-listing-agreement-signed@portal.bou
+ ghtwithscott.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Listing Agreement Signed — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-under-contract@portal.boughtwithsco
+ tt.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Under Contract — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-earnest-money-due-5-000@portal.boug
+ htwithscott.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Earnest Money Due ($5\,000) — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-financing-application-deadline@port
+ al.boughtwithscott.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Financing Application Deadline — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-inspection-response-deadline@portal
+ .boughtwithscott.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Inspection Response Deadline — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-homeowner-s-insurance-commitment-de
+ adline@portal.boughtwithscott.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Homeowner's Insurance Commitment Deadline — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-loan-approval-deadline@portal.bough
+ twithscott.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Loan Approval Deadline — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-closing@portal.boughtwithscott.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Closing — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:chas-bowman-6Zz4UZYrg168cafRxoY82g-seller-s-inspection-reply-deadline@
+ portal.boughtwithscott.com
+DTSTAMP:20261127T130133Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Seller's Inspection Reply Deadline — 7877 Blue Jay Way
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/chas-b
+ owman-6Zz4UZYrg168cafRxoY82g/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
