@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scott White Transaction Portal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:10764 Pimlico Cir Transaction Timeline
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:michael-vanderwier-hqIRrwWP1UYjEmzh9Ejygw-listed@portal.boughtwithscot
+ t.com
+DTSTAMP:20261223T004056Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Listed — 10764 Pimlico Cir
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/michae
+ l-vanderwier-hqIRrwWP1UYjEmzh9Ejygw/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-vanderwier-hqIRrwWP1UYjEmzh9Ejygw-price-reduced-to-350-000@por
+ tal.boughtwithscott.com
+DTSTAMP:20261223T004056Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:Price Reduced to $350\,000 — 10764 Pimlico Cir
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/michae
+ l-vanderwier-hqIRrwWP1UYjEmzh9Ejygw/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-vanderwier-hqIRrwWP1UYjEmzh9Ejygw-back-on-market-active@portal
+ .boughtwithscott.com
+DTSTAMP:20261223T004056Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Back on Market (Active) — 10764 Pimlico Cir
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/michae
+ l-vanderwier-hqIRrwWP1UYjEmzh9Ejygw/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-vanderwier-hqIRrwWP1UYjEmzh9Ejygw-under-contract@portal.bought
+ withscott.com
+DTSTAMP:20261223T004056Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Under Contract — 10764 Pimlico Cir
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/michae
+ l-vanderwier-hqIRrwWP1UYjEmzh9Ejygw/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-vanderwier-hqIRrwWP1UYjEmzh9Ejygw-earnest-money-submitted-2-80
+ 0@portal.boughtwithscott.com
+DTSTAMP:20261223T004056Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Earnest Money Submitted ($2\,800) — 10764 Pimlico Cir
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/michae
+ l-vanderwier-hqIRrwWP1UYjEmzh9Ejygw/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-vanderwier-hqIRrwWP1UYjEmzh9Ejygw-buyer-s-contingency-525-syca
+ more-st-westfield-scheduled-to-close@portal.boughtwithscott.com
+DTSTAMP:20261223T004056Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Buyer's Contingency: 525 Sycamore St (Westfield) Scheduled to Clos
+ e — 10764 Pimlico Cir
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/michae
+ l-vanderwier-hqIRrwWP1UYjEmzh9Ejygw/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-vanderwier-hqIRrwWP1UYjEmzh9Ejygw-as-is-inspection-response-de
+ adline@portal.boughtwithscott.com
+DTSTAMP:20261223T004056Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:As-Is Inspection Response Deadline — 10764 Pimlico Cir
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/michae
+ l-vanderwier-hqIRrwWP1UYjEmzh9Ejygw/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:michael-vanderwier-hqIRrwWP1UYjEmzh9Ejygw-closing@portal.boughtwithsco
+ tt.com
+DTSTAMP:20261223T004056Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Closing — 10764 Pimlico Cir
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/michae
+ l-vanderwier-hqIRrwWP1UYjEmzh9Ejygw/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
